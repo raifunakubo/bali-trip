@@ -1,0 +1,1776 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BALI 2026｜7泊8日の旅 — 6.23 - 7.1</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Zen+Kaku+Gothic+New:wght@300;400;500;700;900&family=DM+Serif+Display&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #f5ede0;
+    --cream-deep: #ebe0cd;
+    --paper: #faf6ef;
+    --ink: #1f1410;
+    --ink-soft: #4a3a30;
+    --ink-light: #7a6a5e;
+    --terracotta: #c44d2e;
+    --terracotta-deep: #8b3520;
+    --teal: #1d4f5c;
+    --teal-light: #2d6e7e;
+    --gold: #b08642;
+    --gold-soft: #d4af6f;
+    --leaf: #3a5a3a;
+
+    --font-display: 'Shippori Mincho', 'DM Serif Display', serif;
+    --font-display-en: 'DM Serif Display', 'Shippori Mincho', serif;
+    --font-italic: 'Cormorant Garamond', serif;
+    --font-body: 'Zen Kaku Gothic New', system-ui, sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.7;
+    font-weight: 400;
+    overflow-x: hidden;
+  }
+
+  body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    background-image:
+      radial-gradient(circle at 1px 1px, rgba(31, 20, 16, 0.08) 1px, transparent 0);
+    background-size: 24px 24px;
+    pointer-events: none;
+    z-index: 1;
+    opacity: 0.4;
+  }
+
+  img { max-width: 100%; height: auto; display: block; }
+  a { color: inherit; }
+
+  /* ========== NAVIGATION ========== */
+  .nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(245, 237, 224, 0.85);
+    backdrop-filter: blur(20px) saturate(1.2);
+    -webkit-backdrop-filter: blur(20px) saturate(1.2);
+    border-bottom: 1px solid rgba(31, 20, 16, 0.08);
+  }
+
+  .nav-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 14px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .nav-logo {
+    font-family: var(--font-display-en);
+    font-size: 20px;
+    letter-spacing: 0.15em;
+    color: var(--terracotta);
+  }
+
+  .nav-logo span { color: var(--ink); }
+
+  .nav-days {
+    display: flex;
+    gap: 4px;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .nav-days::-webkit-scrollbar { display: none; }
+
+  .nav-day {
+    flex-shrink: 0;
+    padding: 6px 12px;
+    font-family: var(--font-display-en);
+    font-size: 13px;
+    color: var(--ink-light);
+    text-decoration: none;
+    border-radius: 100px;
+    transition: all 0.2s;
+    letter-spacing: 0.05em;
+  }
+
+  .nav-day:hover {
+    background: var(--terracotta);
+    color: var(--paper);
+  }
+
+  /* ========== HERO ========== */
+  .hero {
+    position: relative;
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 32px 100px;
+    overflow: hidden;
+  }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+  }
+
+  .hero-bg::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at 70% 20%, rgba(196, 77, 46, 0.18), transparent 60%),
+      radial-gradient(ellipse at 20% 80%, rgba(29, 79, 92, 0.15), transparent 55%),
+      linear-gradient(180deg, transparent, var(--cream-deep) 90%);
+  }
+
+  .hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.35;
+    filter: sepia(0.15) saturate(0.9);
+    mix-blend-mode: multiply;
+  }
+
+  .hero-inner {
+    position: relative;
+    max-width: 1280px;
+    width: 100%;
+    margin: 0 auto;
+    z-index: 2;
+  }
+
+  .hero-meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 32px;
+    font-family: var(--font-display-en);
+    font-size: 13px;
+    letter-spacing: 0.3em;
+    color: var(--terracotta);
+    text-transform: uppercase;
+  }
+
+  .hero-meta .line {
+    flex: 1;
+    max-width: 80px;
+    height: 1px;
+    background: var(--terracotta);
+    opacity: 0.4;
+  }
+
+  .hero-title {
+    font-family: var(--font-display-en);
+    font-size: clamp(72px, 14vw, 200px);
+    line-height: 0.88;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+    margin-bottom: 8px;
+    font-weight: 400;
+  }
+
+  .hero-title em {
+    font-family: var(--font-italic);
+    font-style: italic;
+    font-weight: 300;
+    color: var(--terracotta);
+  }
+
+  .hero-subtitle {
+    font-family: var(--font-display);
+    font-size: clamp(20px, 3vw, 32px);
+    color: var(--ink-soft);
+    margin-bottom: 48px;
+    margin-top: 16px;
+    letter-spacing: 0.05em;
+    font-weight: 500;
+  }
+
+  .hero-info {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 32px;
+    max-width: 900px;
+    padding-top: 32px;
+    border-top: 1px solid rgba(31, 20, 16, 0.15);
+  }
+
+  .info-block .label {
+    font-family: var(--font-display-en);
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    color: var(--ink-light);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .info-block .value {
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--ink);
+    font-weight: 600;
+    line-height: 1.3;
+  }
+
+  .info-block .value-en {
+    font-family: var(--font-display-en);
+    font-size: 24px;
+  }
+
+  /* ========== SECTION COMMON ========== */
+  .section {
+    position: relative;
+    z-index: 2;
+    padding: 100px 32px;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .section-head {
+    margin-bottom: 64px;
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+    border-bottom: 1px solid rgba(31, 20, 16, 0.15);
+    padding-bottom: 24px;
+  }
+
+  .section-eyebrow {
+    font-family: var(--font-display-en);
+    font-size: 13px;
+    letter-spacing: 0.3em;
+    color: var(--terracotta);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .section-title {
+    font-family: var(--font-display);
+    font-size: clamp(36px, 6vw, 64px);
+    line-height: 1;
+    color: var(--ink);
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .section-title em {
+    font-family: var(--font-italic);
+    font-style: italic;
+    color: var(--terracotta);
+  }
+
+  /* ========== OVERVIEW ========== */
+  .overview-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 16px;
+  }
+
+  .ov-card {
+    background: var(--paper);
+    border: 1px solid rgba(31, 20, 16, 0.08);
+    padding: 24px;
+    border-radius: 4px;
+    text-decoration: none;
+    color: inherit;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .ov-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--terracotta);
+    box-shadow: 0 16px 40px -12px rgba(31, 20, 16, 0.15);
+  }
+
+  .ov-card::after {
+    content: '→';
+    position: absolute;
+    top: 24px;
+    right: 24px;
+    font-family: var(--font-display-en);
+    color: var(--ink-light);
+    transition: all 0.3s;
+  }
+
+  .ov-card:hover::after {
+    color: var(--terracotta);
+    transform: translateX(4px);
+  }
+
+  .ov-day {
+    font-family: var(--font-display-en);
+    font-size: 14px;
+    letter-spacing: 0.25em;
+    color: var(--terracotta);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+
+  .ov-date {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+
+  .ov-date small {
+    font-size: 14px;
+    font-weight: 400;
+    color: var(--ink-light);
+    margin-left: 4px;
+  }
+
+  .ov-theme {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+    margin-bottom: 20px;
+    min-height: 42px;
+  }
+
+  .ov-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 16px;
+    border-top: 1px solid rgba(31, 20, 16, 0.08);
+  }
+
+  .ov-stay {
+    font-family: var(--font-display-en);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--ink-light);
+    text-transform: uppercase;
+  }
+
+  .ov-difficulty {
+    color: var(--terracotta);
+    letter-spacing: 2px;
+    font-size: 12px;
+  }
+
+  .ov-difficulty .dim { color: rgba(196, 77, 46, 0.2); }
+
+  /* ========== DAY SECTION ========== */
+  .day {
+    position: relative;
+    z-index: 2;
+    padding: 80px 32px;
+    max-width: 1280px;
+    margin: 0 auto;
+  }
+
+  .day:nth-child(even) .day-grid {
+    direction: rtl;
+  }
+
+  .day:nth-child(even) .day-grid > * {
+    direction: ltr;
+  }
+
+  .day-hero {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 48px;
+    margin-bottom: 64px;
+    align-items: end;
+  }
+
+  .day-hero-text { max-width: 720px; }
+
+  .day-number-row {
+    display: flex;
+    align-items: baseline;
+    gap: 24px;
+    margin-bottom: 24px;
+  }
+
+  .day-number {
+    font-family: var(--font-display-en);
+    font-size: clamp(80px, 14vw, 160px);
+    line-height: 0.85;
+    color: var(--terracotta);
+    font-weight: 400;
+    letter-spacing: -0.03em;
+  }
+
+  .day-date-block .day-date-day {
+    font-family: var(--font-display-en);
+    font-size: 13px;
+    letter-spacing: 0.3em;
+    color: var(--ink-light);
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+
+  .day-date-block .day-date-num {
+    font-family: var(--font-display);
+    font-size: 28px;
+    font-weight: 600;
+    line-height: 1;
+  }
+
+  .day-title {
+    font-family: var(--font-display);
+    font-size: clamp(32px, 5vw, 52px);
+    line-height: 1.15;
+    color: var(--ink);
+    font-weight: 600;
+    margin-bottom: 16px;
+    letter-spacing: -0.01em;
+  }
+
+  .day-title em {
+    font-family: var(--font-italic);
+    font-style: italic;
+    color: var(--terracotta);
+    font-weight: 400;
+  }
+
+  .day-lead {
+    font-size: 17px;
+    color: var(--ink-soft);
+    line-height: 1.8;
+    margin-bottom: 24px;
+  }
+
+  .day-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+  }
+
+  .day-tag {
+    padding: 4px 12px;
+    background: var(--paper);
+    border: 1px solid rgba(31, 20, 16, 0.15);
+    border-radius: 100px;
+    font-size: 12px;
+    color: var(--ink-soft);
+    letter-spacing: 0.05em;
+  }
+
+  .day-tag.accent {
+    background: var(--teal);
+    color: var(--paper);
+    border-color: var(--teal);
+  }
+
+  /* Photo gallery */
+  .day-photos {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 56px;
+  }
+
+  .day-photos.cols-1 { grid-template-columns: 1fr; }
+  .day-photos.cols-2 { grid-template-columns: 1.5fr 1fr; }
+  .day-photos.cols-3 { grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 1fr 1fr; }
+
+  .day-photo {
+    position: relative;
+    overflow: hidden;
+    border-radius: 2px;
+    aspect-ratio: 4 / 3;
+  }
+
+  .day-photos.cols-3 .day-photo:first-child {
+    grid-row: span 2;
+    aspect-ratio: 3 / 4;
+  }
+
+  .day-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+
+  .day-photo:hover img { transform: scale(1.05); }
+
+  .day-photo-caption {
+    position: absolute;
+    bottom: 12px;
+    left: 12px;
+    right: 12px;
+    color: white;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.6);
+    z-index: 2;
+    font-weight: 500;
+  }
+
+  /* Schedule + Map grid */
+  .day-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  /* Schedule table */
+  .schedule {
+    background: var(--paper);
+    border: 1px solid rgba(31, 20, 16, 0.08);
+    padding: 36px;
+    border-radius: 4px;
+  }
+
+  .schedule-title {
+    font-family: var(--font-display-en);
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    color: var(--terracotta);
+    text-transform: uppercase;
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid rgba(31, 20, 16, 0.1);
+  }
+
+  .schedule-row {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 20px;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(31, 20, 16, 0.06);
+    align-items: baseline;
+  }
+
+  .schedule-row:last-child { border-bottom: none; }
+
+  .schedule-row.highlight {
+    margin: 8px -20px;
+    padding: 14px 20px;
+    background: rgba(196, 77, 46, 0.06);
+    border-radius: 4px;
+    border-bottom: 1px solid transparent;
+  }
+
+  .schedule-time {
+    font-family: var(--font-display-en);
+    font-size: 14px;
+    color: var(--terracotta);
+    font-weight: 400;
+    letter-spacing: 0.05em;
+  }
+
+  .schedule-event {
+    font-size: 14px;
+    color: var(--ink);
+    line-height: 1.6;
+  }
+
+  .schedule-event strong {
+    font-weight: 700;
+    color: var(--ink);
+  }
+
+  .schedule-event small {
+    display: block;
+    font-size: 12px;
+    color: var(--ink-light);
+    margin-top: 2px;
+  }
+
+  /* Map */
+  .day-side {
+    position: sticky;
+    top: 100px;
+  }
+
+  .map-wrap {
+    border: 1px solid rgba(31, 20, 16, 0.1);
+    border-radius: 4px;
+    overflow: hidden;
+    background: var(--paper);
+    margin-bottom: 24px;
+  }
+
+  .map-wrap iframe {
+    width: 100%;
+    height: 360px;
+    border: 0;
+    display: block;
+  }
+
+  .map-label {
+    padding: 12px 16px;
+    font-family: var(--font-display-en);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--ink-light);
+    text-transform: uppercase;
+    border-top: 1px solid rgba(31, 20, 16, 0.08);
+    background: var(--cream);
+  }
+
+  /* Tips card */
+  .tip-card {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 28px;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .tip-card::before {
+    content: '!';
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    font-family: var(--font-display-en);
+    font-size: 80px;
+    color: var(--terracotta);
+    opacity: 0.3;
+    line-height: 1;
+  }
+
+  .tip-card-title {
+    font-family: var(--font-display-en);
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    color: var(--gold-soft);
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .tip-card-body {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--cream);
+  }
+
+  .tip-card-body strong { color: var(--gold-soft); }
+
+  /* ========== DIVIDER ========== */
+  .divider {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 32px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .divider-inner {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    padding: 32px 0;
+    border-top: 1px solid rgba(31, 20, 16, 0.1);
+  }
+
+  .divider-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(31, 20, 16, 0.2), transparent);
+  }
+
+  .divider-ornament {
+    font-family: var(--font-italic);
+    font-style: italic;
+    font-size: 18px;
+    color: var(--terracotta);
+    letter-spacing: 0.05em;
+  }
+
+  /* ========== TIPS SECTION ========== */
+  .tips-bg {
+    background: var(--ink);
+    color: var(--cream);
+    padding: 100px 0;
+    margin-top: 100px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .tips-bg .section-title { color: var(--cream); }
+  .tips-bg .section-title em { color: var(--gold-soft); }
+  .tips-bg .section-eyebrow { color: var(--gold-soft); }
+  .tips-bg .section-head { border-bottom-color: rgba(245, 237, 224, 0.15); }
+
+  .tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+  }
+
+  .tip {
+    border-left: 2px solid var(--terracotta);
+    padding-left: 24px;
+  }
+
+  .tip-num {
+    font-family: var(--font-display-en);
+    font-size: 14px;
+    color: var(--gold-soft);
+    letter-spacing: 0.2em;
+    margin-bottom: 12px;
+  }
+
+  .tip-title {
+    font-family: var(--font-display);
+    font-size: 22px;
+    color: var(--cream);
+    font-weight: 600;
+    margin-bottom: 12px;
+    line-height: 1.3;
+  }
+
+  .tip-body {
+    font-size: 14px;
+    line-height: 1.7;
+    color: rgba(245, 237, 224, 0.8);
+  }
+
+  /* ========== FOOTER ========== */
+  .footer {
+    padding: 60px 32px 80px;
+    text-align: center;
+    background: var(--ink);
+    color: var(--cream);
+    position: relative;
+    z-index: 2;
+  }
+
+  .footer-mark {
+    font-family: var(--font-italic);
+    font-style: italic;
+    font-size: 28px;
+    color: var(--gold-soft);
+    margin-bottom: 16px;
+  }
+
+  .footer-text {
+    font-family: var(--font-display-en);
+    font-size: 11px;
+    letter-spacing: 0.3em;
+    color: rgba(245, 237, 224, 0.5);
+    text-transform: uppercase;
+  }
+
+  /* ========== RESPONSIVE ========== */
+  @media (max-width: 880px) {
+    .nav-inner { padding: 12px 20px; }
+    .hero { padding: 48px 20px 80px; }
+    .section, .day { padding-left: 20px; padding-right: 20px; padding-top: 60px; padding-bottom: 60px; }
+    .day-grid { grid-template-columns: 1fr; gap: 32px; }
+    .day:nth-child(even) .day-grid { direction: ltr; }
+    .day-side { position: static; }
+    .schedule { padding: 24px; }
+    .schedule-row { grid-template-columns: 90px 1fr; gap: 12px; }
+    .day-photos.cols-3 { grid-template-columns: 1fr 1fr; }
+    .day-photos.cols-3 .day-photo:first-child { grid-row: auto; aspect-ratio: 4 / 3; grid-column: span 2; }
+    .day-photos.cols-2 { grid-template-columns: 1fr; }
+    .hero-info { gap: 24px; }
+    .day-number-row { gap: 16px; }
+    .tips-bg { padding: 60px 0; }
+    .tip { padding-left: 16px; }
+  }
+
+  @media (max-width: 480px) {
+    .nav-logo { font-size: 16px; }
+    .schedule-row { grid-template-columns: 70px 1fr; gap: 8px; }
+    .schedule-time { font-size: 12px; }
+    .schedule-event { font-size: 13px; }
+  }
+
+  /* Print */
+  @media print {
+    .nav, .hero-bg, .day-photos, .map-wrap iframe { display: none !important; }
+    body { background: white; }
+    .day { page-break-after: always; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ========== NAVIGATION ========== -->
+<nav class="nav">
+  <div class="nav-inner">
+    <div class="nav-logo">BALI <span>'26</span></div>
+    <div class="nav-days">
+      <a href="#day-1" class="nav-day">Day 1</a>
+      <a href="#day-2" class="nav-day">Day 2</a>
+      <a href="#day-3" class="nav-day">Day 3</a>
+      <a href="#day-4" class="nav-day">Day 4</a>
+      <a href="#day-5" class="nav-day">Day 5</a>
+      <a href="#day-6" class="nav-day">Day 6</a>
+      <a href="#day-7" class="nav-day">Day 7</a>
+      <a href="#day-8" class="nav-day">Day 8</a>
+    </div>
+  </div>
+</nav>
+
+<!-- ========== HERO ========== -->
+<header class="hero">
+  <div class="hero-bg">
+    <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMujxBU6gOyvmOlQj3nGceaJ5E-xqc-E0QPqpOSGoBoyuVJWNAl6lE91AN3TmJ3SU9IQqSXAH8QIrmuT5w6P-bKmiTadchSBffBZ5D5UAJWAPeCmZE8nhvEl1-qXZ2uhYYPC0w3cv5bZUTV5w=s4800-w1600-h900" alt="Bali rice terrace">
+  </div>
+  <div class="hero-inner">
+    <div class="hero-meta">
+      <span class="line"></span>
+      <span>A Family Journey · 7 Nights · Indonesia</span>
+    </div>
+    <h1 class="hero-title">Bali<br><em>2026.</em></h1>
+    <p class="hero-subtitle">ウブドの森と、サヌールの海と、寺院をめぐる7泊8日</p>
+
+    <div class="hero-info">
+      <div class="info-block">
+        <div class="label">Dates</div>
+        <div class="value value-en">Jun 23 — Jul 1</div>
+      </div>
+      <div class="info-block">
+        <div class="label">Duration</div>
+        <div class="value">7泊8日</div>
+      </div>
+      <div class="info-block">
+        <div class="label">Base 1</div>
+        <div class="value">ウブド <span style="font-family:var(--font-display-en); color:var(--ink-light); font-size:14px;">3 nights</span></div>
+      </div>
+      <div class="info-block">
+        <div class="label">Base 2</div>
+        <div class="value">サヌール <span style="font-family:var(--font-display-en); color:var(--ink-light); font-size:14px;">4 nights</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ========== OVERVIEW ========== -->
+<section class="section">
+  <div class="section-head">
+    <div>
+      <div class="section-eyebrow">The Itinerary</div>
+      <h2 class="section-title">8日間の<em>旅程</em></h2>
+    </div>
+  </div>
+
+  <div class="overview-grid">
+    <a href="#day-1" class="ov-card">
+      <div class="ov-day">Day 01</div>
+      <div class="ov-date">6/23<small>火</small></div>
+      <div class="ov-theme">到着、空港からウブドへ直行</div>
+      <div class="ov-meta">
+        <span class="ov-stay">Ubud</span>
+        <span class="ov-difficulty">●<span class="dim">●●●</span></span>
+      </div>
+    </a>
+
+    <a href="#day-2" class="ov-card">
+      <div class="ov-day">Day 02</div>
+      <div class="ov-date">6/24<small>水</small></div>
+      <div class="ov-theme">ウブド町歩き、王宮とレゴンダンス</div>
+      <div class="ov-meta">
+        <span class="ov-stay">Ubud</span>
+        <span class="ov-difficulty">●<span class="dim">●●●</span></span>
+      </div>
+    </a>
+
+    <a href="#day-3" class="ov-card">
+      <div class="ov-day">Day 03</div>
+      <div class="ov-date">6/25<small>木</small></div>
+      <div class="ov-theme">北部1日、聖水寺院とキンタマーニ</div>
+      <div class="ov-meta">
+        <span class="ov-stay">Ubud</span>
+        <span class="ov-difficulty">●●●<span class="dim">●</span></span>
+      </div>
+    </a>
+
+    <a href="#day-4" class="ov-card">
+      <div class="ov-day">Day 04</div>
+      <div class="ov-date">6/26<small>金</small></div>
+      <div class="ov-theme">チャンプアン、ブランコ美術館、サヌールへ</div>
+      <div class="ov-meta">
+        <span class="ov-stay">Sanur</span>
+        <span class="ov-difficulty">●●<span class="dim">●●</span></span>
+      </div>
+    </a>
+
+    <a href="#day-5" class="ov-card">
+      <div class="ov-day">Day 05</div>
+      <div class="ov-date">6/27<small>土</small></div>
+      <div class="ov-theme">サヌール完全休養日、海とスパ</div>
+      <div class="ov-meta">
+        <span class="ov-stay">Sanur</span>
+        <span class="ov-difficulty"><span class="dim">●●●●</span></span>
+      </div>
+    </a>
+
+    <a href="#day-6" class="ov-card">
+      <div class="ov-day">Day 06</div>
+      <div class="ov-date">6/28<small>日</small></div>
+      <div class="ov-theme">ウルワツ寺院とジンバランBBQ</div>
+      <div class="ov-meta">
+        <span class="ov-stay">Sanur</span>
+        <span class="ov-difficulty">●●<span class="dim">●●</span></span>
+      </div>
+    </a>
+
+    <a href="#day-7" class="ov-card">
+      <div class="ov-day">Day 07</div>
+      <div class="ov-date">6/29<small>月</small></div>
+      <div class="ov-theme">ペニダ島1日ツアー、絶景ビーチへ</div>
+      <div class="ov-meta">
+        <span class="ov-stay">Sanur</span>
+        <span class="ov-difficulty">●●●<span class="dim">●</span></span>
+      </div>
+    </a>
+
+    <a href="#day-8" class="ov-card">
+      <div class="ov-day">Day 08</div>
+      <div class="ov-date">6/30<small>火</small></div>
+      <div class="ov-theme">タナロット夕日、深夜便で帰国</div>
+      <div class="ov-meta">
+        <span class="ov-stay">Departure</span>
+        <span class="ov-difficulty">●●<span class="dim">●●</span></span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<div class="divider">
+  <div class="divider-inner">
+    <span class="divider-line"></span>
+    <span class="divider-ornament">Day by Day</span>
+    <span class="divider-line"></span>
+  </div>
+</div>
+
+<!-- ========== DAY 1 ========== -->
+<section id="day-1" class="day">
+  <div class="day-hero">
+    <div class="day-hero-text">
+      <div class="day-number-row">
+        <div class="day-number">01</div>
+        <div class="day-date-block">
+          <div class="day-date-day">Tuesday</div>
+          <div class="day-date-num">6/23</div>
+        </div>
+      </div>
+      <h2 class="day-title"><em>Arrival.</em><br>到着 → ウブドへ直行</h2>
+      <p class="day-lead">深夜のウブドは、ジャングルのざわめきと寺院の灯りに包まれて、すこし神秘的。空港からまっすぐホテルへ向かい、長旅の疲れを癒す夜。</p>
+      <div class="day-tags">
+        <span class="day-tag">移動のみ</span>
+        <span class="day-tag accent">Ubud Stay</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-photos cols-1">
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/places/ANXAkqHetLu6qkTo2UjSaelc13LZa2e_EAZwgRvUh3BktUZr8vdOqZS1TP5F-jPk1JaQ4N6sc2rIWwCtyRW0UoZvb6_3wfpry03GXk0=s4800-w1600-h900" alt="Ubud retreat">
+      <div class="day-photo-caption">Welcome to Ubud — the cultural heart of Bali</div>
+    </div>
+  </div>
+
+  <div class="day-grid">
+    <div class="schedule">
+      <div class="schedule-title">Schedule</div>
+      <div class="schedule-row">
+        <div class="schedule-time">17:30</div>
+        <div class="schedule-event"><strong>デンパサール空港着陸</strong></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">17:30 — 19:00</div>
+        <div class="schedule-event">入国審査・荷物受取・両替<small>ハイシーズンは混雑覚悟で</small></div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">19:00</div>
+        <div class="schedule-event"><strong>空港発、ホテル送迎車でウブドへ</strong><small>事前予約必須・約1.5時間</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">20:30</div>
+        <div class="schedule-event"><strong>ウブドホテル着、チェックイン</strong></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">21:00 — 22:00</div>
+        <div class="schedule-event">ホテル内レストランで軽夕食</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">22:30</div>
+        <div class="schedule-event">就寝・明日に備える</div>
+      </div>
+    </div>
+
+    <div class="day-side">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=-8.5066,115.2625&z=11&output=embed" loading="lazy"></iframe>
+        <div class="map-label">Airport → Ubud · 約1.5時間</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-title">Travel Note</div>
+        <div class="tip-card-body">
+          <strong>事前準備3点：</strong> ①ホテルへ「レイトチェックイン20:30頃」を連絡 ②空港送迎を予約（5,000-7,000円） ③ホテルレストランの営業時間を確認しておく。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-inner"><span class="divider-line"></span><span class="divider-ornament">— ii —</span><span class="divider-line"></span></div></div>
+
+<!-- ========== DAY 2 ========== -->
+<section id="day-2" class="day">
+  <div class="day-hero">
+    <div class="day-hero-text">
+      <div class="day-number-row">
+        <div class="day-number">02</div>
+        <div class="day-date-block">
+          <div class="day-date-day">Wednesday</div>
+          <div class="day-date-num">6/24</div>
+        </div>
+      </div>
+      <h2 class="day-title">ウブドの<em>町歩き。</em></h2>
+      <p class="day-lead">象の洞窟で古代の祈りに触れ、ウブド王宮で王朝の華やかさに触れる。お昼は田んぼに囲まれた茅葺きのバレ席で、名物のアヒル料理。夕暮れにはガムランの音色とともに伝統舞踊レゴン・ダンス。</p>
+      <div class="day-tags">
+        <span class="day-tag">文化</span>
+        <span class="day-tag">徒歩中心</span>
+        <span class="day-tag">名物グルメ</span>
+        <span class="day-tag accent">Ubud Stay</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-photos cols-3">
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZO38ZEQ4FMScObdSy-rTTnp01Y4mKo-AfT2eo1shDKjVCiOzNu8CxWfs5mUFWODveujDGXrFA-U-u2Kd1iPoE5QCsyR-aGUK3jdfh5v6ALeWjrQylJ6phFXEiij_YwqtiHszhwmoQ4r3rl_Od-d-riwRg=s4800-w800-h1100" alt="Ubud Royal Palace">
+      <div class="day-photo-caption">サレンアグン宮殿（ウブド王宮）</div>
+    </div>
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZNOdDHXdG8dgGswATXKRqfQAtA1HR-2JFGDudqDJkICqNrE-ZCPD3g3fo1-61lHs_yUmVA-zJ9OsPNZJE5l0U5i_myqarxgEhH-fExbT-8oeE4GneO29aGp0sFm1-5IYZidtcELUCDEvTFf23Y=s4800-w800-h600" alt="Goa Gajah">
+      <div class="day-photo-caption">ゴア・ガジャ</div>
+    </div>
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZOpAyxkv8e_Arf800_3Suo-CKwpmT0oqoPjlj9RWqugs6aXLgIyoTCDh8ERFP_5h4J6WLtaz7qtHFBAo3A6hojmhw2PmE6oNSBMUfUWlL5Ke1kx7IAQ017jtZVD_93tuSvfwuQu4xWyZGjbCg=s4800-w800-h600" alt="Legong Dance">
+      <div class="day-photo-caption">レゴン・ダンス</div>
+    </div>
+  </div>
+
+  <div class="day-grid">
+    <div class="schedule">
+      <div class="schedule-title">Schedule</div>
+      <div class="schedule-row">
+        <div class="schedule-time">8:00 — 9:00</div>
+        <div class="schedule-event">ホテルで朝食</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">9:30 — 10:30</div>
+        <div class="schedule-event"><strong>ゴア・ガジャ（象の洞窟）</strong><small>11世紀の遺跡・ウブドから車15分</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">11:00</div>
+        <div class="schedule-event">ウブド中心部へドライブ</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">11:30 — 13:30</div>
+        <div class="schedule-event"><strong>ベベ・ブンギル（Bebek Bengil）でランチ</strong><small>名物ベベッ・ベトゥトゥの元祖店・田んぼを望むバレ席で</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">13:30 — 14:00</div>
+        <div class="schedule-event">ホテル戻り、ひと休み</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">14:00 — 17:00</div>
+        <div class="schedule-event"><strong>サレンアグン宮殿 → サラスワティ寺院 → アートマーケット</strong><small>ウブド中心部・徒歩で巡れる</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">17:00 — 18:30</div>
+        <div class="schedule-event">ホテル戻り、シャワーと休憩</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">18:30 — 19:30</div>
+        <div class="schedule-event">早めの軽夕食</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">19:30 — 21:00</div>
+        <div class="schedule-event"><strong>レゴンダンス鑑賞</strong><small>王宮中庭・チケットは現地購入可</small></div>
+      </div>
+    </div>
+
+    <div class="day-side">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=-8.5066,115.2625&z=14&output=embed" loading="lazy"></iframe>
+        <div class="map-label">Ubud Center · ウブド中心部</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-title">Local Tips</div>
+        <div class="tip-card-body">
+          <strong>ベベ・ブンギル：</strong>名物は「クリスピー・ダック」と「ベベッ・ベトゥトゥ」（伝統香草蒸し焼き）。お昼の混雑を避けて<strong>11:30頃の入店</strong>がおすすめ。奥の田んぼビュー席は要リクエスト。<br><br>
+          <strong>レゴンダンス：</strong>毎晩19:30から王宮中庭で開催。<strong>夕方17時頃に王宮入口でチケット購入</strong>すると前列確保しやすい。約100,000ルピア。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-inner"><span class="divider-line"></span><span class="divider-ornament">— iii —</span><span class="divider-line"></span></div></div>
+
+<!-- ========== DAY 3 ========== -->
+<section id="day-3" class="day">
+  <div class="day-hero">
+    <div class="day-hero-text">
+      <div class="day-number-row">
+        <div class="day-number">03</div>
+        <div class="day-date-block">
+          <div class="day-date-day">Thursday</div>
+          <div class="day-date-num">6/25</div>
+        </div>
+      </div>
+      <h2 class="day-title">北部の<em>聖地</em>を巡る。</h2>
+      <p class="day-lead">プジェン村の隠れた寺院、千年の聖水寺院での沐浴、火山を見下ろすランチ、そして黄金に輝くライステラス。バリの霊性と自然を一日で味わう、旅のハイライト。</p>
+      <div class="day-tags">
+        <span class="day-tag">専用車1日</span>
+        <span class="day-tag">早朝出発</span>
+        <span class="day-tag accent">Ubud Stay</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-photos cols-3">
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMujxBU6gOyvmOlQj3nGceaJ5E-xqc-E0QPqpOSGoBoyuVJWNAl6lE91AN3TmJ3SU9IQqSXAH8QIrmuT5w6P-bKmiTadchSBffBZ5D5UAJWAPeCmZE8nhvEl1-qXZ2uhYYPC0w3cv5bZUTV5w=s4800-w900-h1200" alt="Tegallalang">
+      <div class="day-photo-caption">テガララン・ライステラス</div>
+    </div>
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMtEnRudR3GUK87YoFUtatoBMap03qq6ptQ_-gDS4gnkZiADni1if8ENx0GeRYnQ6DsNz8Bg7wW7IL1aeKh4CKllL4G1WMR9H784iY6M5N-1hKAfwHglitE7pLpgl8rXHS4RjhXFW8VaBY=s4800-w800-h600" alt="Tirta Empul">
+      <div class="day-photo-caption">ティルタ・エンプル</div>
+    </div>
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMm94D4nI0gP1lnzhg_JGl6Nhzg1g7QOBJ06eY8wwM4bx3BZsgDWwt4s0j3uhM_zCGPoUVbZ78eNhnELRL0vOeEepaNS-6jkMSxn4UI8tB8p1uJd54USqo-zorR5xxsKZCbWBLWicmq6cLOrQ=s4800-w800-h600" alt="Mount Batur">
+      <div class="day-photo-caption">キンタマーニ・バトゥール火山</div>
+    </div>
+  </div>
+
+  <div class="day-grid">
+    <div class="schedule">
+      <div class="schedule-title">Schedule · 最ハードDay</div>
+      <div class="schedule-row">
+        <div class="schedule-time">7:00 — 7:45</div>
+        <div class="schedule-event">朝食</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">8:00</div>
+        <div class="schedule-event"><strong>ホテル発・専用車で北部へ</strong></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">8:30 — 9:00</div>
+        <div class="schedule-event"><strong>プスリン・ジャガッ寺院</strong><small>プジェン村・「世界の臍」の意・隠れた聖地</small></div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">9:45 — 11:30</div>
+        <div class="schedule-event"><strong>ティルタ・エンプル寺院</strong><small>聖なる湧水・沐浴体験は1.5時間</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">11:30 — 12:30</div>
+        <div class="schedule-event">キンタマーニへドライブ<small>標高1,500mまで上昇</small></div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">12:30 — 14:30</div>
+        <div class="schedule-event"><strong>キンタマーニで絶景ランチ</strong><small>バトゥール火山＆クレーター湖ビュー</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">14:30 — 15:30</div>
+        <div class="schedule-event">テガラランへ下山</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">15:30 — 17:00</div>
+        <div class="schedule-event"><strong>テガラランのライステラス</strong><small>午後の柔らかい光が映える</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">17:30</div>
+        <div class="schedule-event">ウブド帰着</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">17:30 — 19:00</div>
+        <div class="schedule-event">スパでマッサージ（疲労リセット）</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">19:00 — 21:00</div>
+        <div class="schedule-event">夕食</div>
+      </div>
+    </div>
+
+    <div class="day-side">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=-8.35,115.32&z=11&output=embed" loading="lazy"></iframe>
+        <div class="map-label">Ubud → Pejeng → Tirta Empul → Kintamani → Tegallalang</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-title">Important</div>
+        <div class="tip-card-body">
+          <strong>キンタマーニは標高1,500m</strong>で日中でも20-23℃と涼しい。<strong>薄手の羽織りものを必ず持参</strong>。午後は雲が出やすいので、ランチを早めに済ませて景色を堪能するのがおすすめ。寺院では肩・膝を覆う服または貸出サロンを使用。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-inner"><span class="divider-line"></span><span class="divider-ornament">— iv —</span><span class="divider-line"></span></div></div>
+
+<!-- ========== DAY 4 ========== -->
+<section id="day-4" class="day">
+  <div class="day-hero">
+    <div class="day-hero-text">
+      <div class="day-number-row">
+        <div class="day-number">04</div>
+        <div class="day-date-block">
+          <div class="day-date-day">Friday</div>
+          <div class="day-date-num">6/26</div>
+        </div>
+      </div>
+      <h2 class="day-title">アートと<em>移動。</em></h2>
+      <p class="day-lead">朝の涼しいうちにチャンプアン・リッジを歩き、「バリのダリ」と呼ばれた画家ブランコの邸宅美術館へ。午後はクルンクン王朝の天井画に見惚れ、サヌールの海へ。</p>
+      <div class="day-tags">
+        <span class="day-tag">移動日</span>
+        <span class="day-tag">アート</span>
+        <span class="day-tag accent">Sanur Stay</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-photos cols-3">
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMjk_ZJDHMPM59mYobh0OweRmxDCA72wDiHSCXzy73F-5YWR9Np0eyTD7TldO3Ngdy_EMqNexUToXwjg1-gy3qHMntgns2lFGrYniGctps3p7fk2ffjp6mkyZO890G42Kdl--nHNMQZ_6EaxA=s4800-w900-h1200" alt="Campuhan Ridge Walk">
+      <div class="day-photo-caption">チャンプアン・リッジ・ウォーク</div>
+    </div>
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZOIxLtPBpcF8w0qaP9Fp_E0fJ9Jz_yk_MZ5XcBm0vE_vO5_-PiUEbZ_J8dx6a_K2rLq6PWLBrkSSyGvnpLE-rL1ybRRMMQCPeANNs2fZLYC5VtkPGeIGpphwEPdz6MVyz9pSA5HGkxW4PRFyw=s4800-w800-h600" alt="Blanco Renaissance Museum">
+      <div class="day-photo-caption">ブランコ・ルネッサンス美術館</div>
+    </div>
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZN8rG1duqBM5sF9jnnX3w2lASGugZ-Vlrt1ZigOcREM3in15bdSxXNTD4jN-NkG2poTRZnJtAOHS0NOG-n4FLZGugO24idRbc7-wqKa1fd4dpdeNzNvkGY_rSVjabZdl9uw4DGjCf6fjiV-=s4800-w800-h600" alt="Sanur Beach">
+      <div class="day-photo-caption">サヌール・ビーチ</div>
+    </div>
+  </div>
+
+  <div class="day-grid">
+    <div class="schedule">
+      <div class="schedule-title">Schedule</div>
+      <div class="schedule-row">
+        <div class="schedule-time">6:30 — 7:00</div>
+        <div class="schedule-event">軽朝食</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">7:30 — 9:00</div>
+        <div class="schedule-event"><strong>チャンプアン・リッジ・ウォーク</strong><small>涼しい朝に・片道30分の絶景散歩道</small></div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">9:30 — 11:00</div>
+        <div class="schedule-event"><strong>ブランコ・ルネッサンス美術館</strong><small>リッジ入口すぐ・オウムのお出迎え</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">11:00 — 12:00</div>
+        <div class="schedule-event">近隣カフェでブランチ</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">12:30</div>
+        <div class="schedule-event">チェックアウト、クルンクン方面へ出発</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">13:15 — 14:45</div>
+        <div class="schedule-event"><strong>スマラブラ宮殿（クルタ・ゴサ）</strong><small>18世紀の裁判の館・天井画が圧巻</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">14:45 — 15:45</div>
+        <div class="schedule-event">サヌールへ移動</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">15:45</div>
+        <div class="schedule-event">サヌール着、チェックイン</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">16:00 — 18:00</div>
+        <div class="schedule-event">ビーチ散歩、プールでまったり</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">19:00 — 21:00</div>
+        <div class="schedule-event">サヌールでシーフードディナー</div>
+      </div>
+    </div>
+
+    <div class="day-side">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=-8.62,115.33&z=10&output=embed" loading="lazy"></iframe>
+        <div class="map-label">Ubud → Klungkung → Sanur</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-title">Don't miss</div>
+        <div class="tip-card-body">
+          <strong>クルタ・ゴサの天井画</strong>は伝統カマサン様式で、地獄と天国の寓意を描いた傑作。見上げて首が痛くなりますが、双眼鏡を持参するか<strong>椅子に座って見上げる</strong>のがおすすめ。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-inner"><span class="divider-line"></span><span class="divider-ornament">— v —</span><span class="divider-line"></span></div></div>
+
+<!-- ========== DAY 5 ========== -->
+<section id="day-5" class="day">
+  <div class="day-hero">
+    <div class="day-hero-text">
+      <div class="day-number-row">
+        <div class="day-number">05</div>
+        <div class="day-date-block">
+          <div class="day-date-day">Saturday</div>
+          <div class="day-date-num">6/27</div>
+        </div>
+      </div>
+      <h2 class="day-title">サヌールで<em>ひと息。</em></h2>
+      <p class="day-lead">何もしない贅沢。サヌールの遊歩道を朝散歩、午後はプールで読書、夕方はバリ式マッサージ。明日からのアドベンチャーに備える、完全休養日。</p>
+      <div class="day-tags">
+        <span class="day-tag">完全休養</span>
+        <span class="day-tag">スパ</span>
+        <span class="day-tag accent">Sanur Stay</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-photos cols-1">
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZOJJChM3R7sE38pX2P1hvlxoac4bGoRSopKvUdcUFeQ9Le-LOi6TCNIqIeTBFglE5qAP8oqhiqSyE6wEC8NViuOtsBSubZXbm_IOf6OwI8XlfmgPLarM59eBqh8dNWqIq43747Mv9_l4zWRYA=s4800-w1600-h900" alt="Sanur Beach">
+      <div class="day-photo-caption">Sanur — 朝のビーチで自転車散歩</div>
+    </div>
+  </div>
+
+  <div class="day-grid">
+    <div class="schedule">
+      <div class="schedule-title">Schedule · Take it slow</div>
+      <div class="schedule-row">
+        <div class="schedule-time">8:00 — 9:30</div>
+        <div class="schedule-event">のんびり朝食</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">9:30 — 12:00</div>
+        <div class="schedule-event"><strong>サヌールビーチ遊歩道散歩</strong><small>自転車レンタル可・約20,000ルピア/時間</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">12:00 — 13:30</div>
+        <div class="schedule-event">ビーチ沿いカフェでランチ</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">14:00 — 16:00</div>
+        <div class="schedule-event">プール／お昼寝</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">16:00 — 18:00</div>
+        <div class="schedule-event"><strong>バリ式マッサージ・スパ</strong><small>事前予約推奨</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">19:00 — 21:00</div>
+        <div class="schedule-event">サヌールでディナー<small>Char Ming, Three Monkeysなど人気店</small></div>
+      </div>
+    </div>
+
+    <div class="day-side">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=-8.7072,115.2626&z=14&output=embed" loading="lazy"></iframe>
+        <div class="map-label">Sanur Beach Walkway</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-title">Why this matters</div>
+        <div class="tip-card-body">
+          連日動いた疲れをリセットする日。<strong>明日のウルワツ＋ジンバラン、明後日のペニダ島ツアーは体力勝負</strong>なので、ここでしっかり休んでおくのが旅全体の成功の鍵。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-inner"><span class="divider-line"></span><span class="divider-ornament">— vi —</span><span class="divider-line"></span></div></div>
+
+<!-- ========== DAY 6 ========== -->
+<section id="day-6" class="day">
+  <div class="day-hero">
+    <div class="day-hero-text">
+      <div class="day-number-row">
+        <div class="day-number">06</div>
+        <div class="day-date-block">
+          <div class="day-date-day">Sunday</div>
+          <div class="day-date-num">6/28</div>
+        </div>
+      </div>
+      <h2 class="day-title">断崖と<em>炎と海。</em></h2>
+      <p class="day-lead">インド洋を見下ろす断崖の上のウルワツ寺院。夕日に染まるなか、トランス状態の男たちが「チャッチャッ」と火を踊る。そして夜の砂浜で、新鮮なシーフードの炭火焼。</p>
+      <div class="day-tags">
+        <span class="day-tag">夕日</span>
+        <span class="day-tag">伝統舞踊</span>
+        <span class="day-tag accent">Sanur Stay</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-photos cols-2">
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZNqdwOzbcVgI-FJgJWWz6LScv7K095bGNNPK4-4cpeLMU5XWkFoUFQnlhWs2vdGJU85tcOgD1c8naBjX-cUYK6myq3GPhZS-xAnUQRpNoOQPG5wuDHpWnlmb6cfXc5ZmRouUg_emiJSF0kV_Q=s4800-w1200-h900" alt="Uluwatu Temple">
+      <div class="day-photo-caption">ウルワツ寺院 · 夕日に染まる断崖</div>
+    </div>
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/places/ANXAkqFE3F_RFmPmiaZaWEwnxbOdVWcoIDfSqGDAiDqQUQPUsi-lfxZDb_wh42MbVICsMAYRzfClq1XVFBISJhyCxbRthicPvWv2VRU=s4800-w800-h900" alt="Jimbaran Bay">
+      <div class="day-photo-caption">ジンバラン湾 · シーフードBBQ</div>
+    </div>
+  </div>
+
+  <div class="day-grid">
+    <div class="schedule">
+      <div class="schedule-title">Schedule</div>
+      <div class="schedule-row">
+        <div class="schedule-time">8:00 — 9:30</div>
+        <div class="schedule-event">朝食</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">9:30 — 12:30</div>
+        <div class="schedule-event">サヌールでまったり</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">12:30 — 13:30</div>
+        <div class="schedule-event">ホテルか海辺でランチ</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">14:00</div>
+        <div class="schedule-event">専用車でウルワツへ出発</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">15:30 — 17:30</div>
+        <div class="schedule-event"><strong>ウルワツ寺院</strong>散策<small>サングラスは猿に注意⚠️</small></div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">18:00 — 19:00</div>
+        <div class="schedule-event"><strong>ケチャダンス</strong>（夕日バック）<small>要事前予約・チケット150,000ルピア</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">19:00</div>
+        <div class="schedule-event">ジンバランへ移動</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">19:30 — 21:30</div>
+        <div class="schedule-event"><strong>ジンバランでシーフードBBQ</strong><small>砂浜にテーブル・要予約</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">22:30</div>
+        <div class="schedule-event">サヌール帰着</div>
+      </div>
+    </div>
+
+    <div class="day-side">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=-8.83,115.13&z=11&output=embed" loading="lazy"></iframe>
+        <div class="map-label">Sanur → Uluwatu → Jimbaran</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-title">Watch out</div>
+        <div class="tip-card-body">
+          <strong>ウルワツの猿は本当にずる賢い。</strong>サングラス、帽子、スマホ、ペットボトル — すぐ盗られます。サングラスは外して鞄にしまうこと。盗られても係員が餌と交換で取り戻してくれますが、ヒヤッとします。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-inner"><span class="divider-line"></span><span class="divider-ornament">— vii —</span><span class="divider-line"></span></div></div>
+
+<!-- ========== DAY 7 ========== -->
+<section id="day-7" class="day">
+  <div class="day-hero">
+    <div class="day-hero-text">
+      <div class="day-number-row">
+        <div class="day-number">07</div>
+        <div class="day-date-block">
+          <div class="day-date-day">Monday</div>
+          <div class="day-date-num">6/29</div>
+        </div>
+      </div>
+      <h2 class="day-title">ペニダ島の<em>絶景。</em></h2>
+      <p class="day-lead">サヌールから高速ボートで30分。T-Rexの形をした巨大な岩、エメラルドの透明な海。バリの隣の島でしか見られない、地球が削り出した彫刻のような風景。</p>
+      <div class="day-tags">
+        <span class="day-tag">ボート移動</span>
+        <span class="day-tag">体力勝負</span>
+        <span class="day-tag accent">Sanur Stay</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-photos cols-2">
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZN0Iu32yF52H-aQj3PeMewIRqkDmDgQVimpnv3Cmz8-WJqvnJprDeZS3Qguevlprb-lCnxc4IRNKuE2BpOa71LrN1_U-TV5ddymLeh_yB0_I4wS_G9Ulb62nJReaBwo6BSVKa6zwuG98zmRAHQ=s4800-w1200-h900" alt="Sanur boat departure">
+      <div class="day-photo-caption">サヌール港から高速ボートで出発</div>
+    </div>
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZPGCdioYtGsLkLtwlhh-1nCE3FDkLxbVig4ADKu231c8NuCRYnIGugtV6zmyatx2K2IYdSJassmRdsZ5f2n_nV8jevv1uW9XHbxjxSgUkygyU9ZCvFgeJM820AaSOsvMpOiJ40u-SktH_wnGQ=s4800-w800-h900" alt="Penida coastline">
+      <div class="day-photo-caption">ケリンキンビーチ展望台から</div>
+    </div>
+  </div>
+
+  <div class="day-grid">
+    <div class="schedule">
+      <div class="schedule-title">Schedule · Penida Day Tour</div>
+      <div class="schedule-row">
+        <div class="schedule-time">6:30 — 7:00</div>
+        <div class="schedule-event">早朝朝食</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">7:30</div>
+        <div class="schedule-event">サヌール港へ移動</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">8:00</div>
+        <div class="schedule-event"><strong>高速ボート出発</strong></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">8:40</div>
+        <div class="schedule-event">ペニダ島・トヤパケ港着、専用車乗換</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">9:30 — 10:30</div>
+        <div class="schedule-event"><strong>ケリンキンビーチ展望台</strong><small>降りずに上から絶景を堪能</small></div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">11:00 — 12:30</div>
+        <div class="schedule-event"><strong>ブロークン・ビーチ ＆ エンジェル・ビラボン</strong><small>隣接・回遊路あり</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">12:30 — 13:30</div>
+        <div class="schedule-event">ランチ<small>Penida Coladaなどビューレストラン</small></div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">14:00 — 15:30</div>
+        <div class="schedule-event"><strong>クリスタル・ベイ</strong><small>穏やかなビーチで休憩・シュノーケル可</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">16:00</div>
+        <div class="schedule-event">港へ</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">16:30</div>
+        <div class="schedule-event">ボート出発</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">17:10</div>
+        <div class="schedule-event">サヌール港帰着</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">19:00 — 21:00</div>
+        <div class="schedule-event">軽めの夕食</div>
+      </div>
+    </div>
+
+    <div class="day-side">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=-8.7514,115.4732&z=11&output=embed" loading="lazy"></iframe>
+        <div class="map-label">Nusa Penida Island</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-title">Crucial Note</div>
+        <div class="tip-card-body">
+          <strong>ケリンキンビーチへの降下は実質崖登りで、往復1.5-2時間の重労働。</strong>「展望台から見るだけ」と<strong>ツアー予約時に明確に伝える</strong>こと。Klook / GetYourGuideで「Nusa Penida West Tour」「Penida Private Tour」が便利。1週間前までに予約推奨。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-inner"><span class="divider-line"></span><span class="divider-ornament">— viii —</span><span class="divider-line"></span></div></div>
+
+<!-- ========== DAY 8 ========== -->
+<section id="day-8" class="day">
+  <div class="day-hero">
+    <div class="day-hero-text">
+      <div class="day-number-row">
+        <div class="day-number">08</div>
+        <div class="day-date-block">
+          <div class="day-date-day">Tuesday</div>
+          <div class="day-date-num">6/30</div>
+        </div>
+      </div>
+      <h2 class="day-title">最後の<em>夕日。</em><br>そして帰路へ。</h2>
+      <p class="day-lead">サヌールでまったり朝を過ごし、フライト前のスパで疲れを癒す。最後はバリ随一の夕日スポット、海上に浮かぶタナロット寺院。沈む太陽を見送って、空港へ。</p>
+      <div class="day-tags">
+        <span class="day-tag">出発日</span>
+        <span class="day-tag">夕日</span>
+        <span class="day-tag accent">深夜0:20便</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="day-photos cols-1">
+    <div class="day-photo">
+      <img src="https://lh3.googleusercontent.com/place-photos/AJRVUZMdz2AFCFFHmVqPU10R0Ev3J53HhwmoyWV_u6dr2dB4zXqTnyeq5ANyg0fEkRbznEjnd-tRmwD_z7F_h5g-ELdlGQwo0QfEGmVPJB0vf8zVLeSkiB-X1n_1TuWx0INUodpLkdqiOk4jneIhXMI=s4800-w1600-h900" alt="Tanah Lot Sunset">
+      <div class="day-photo-caption">タナロット寺院 · 旅の最後を飾る夕日</div>
+    </div>
+  </div>
+
+  <div class="day-grid">
+    <div class="schedule">
+      <div class="schedule-title">Schedule · Final Day</div>
+      <div class="schedule-row">
+        <div class="schedule-time">8:00 — 9:30</div>
+        <div class="schedule-event">のんびり朝食</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">9:30 — 12:00</div>
+        <div class="schedule-event">サヌールでショッピング、最後のビーチ</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">12:00 — 13:30</div>
+        <div class="schedule-event">お気に入りの店で最後のランチ</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">13:30 — 15:30</div>
+        <div class="schedule-event">スパ／マッサージ<small>フライト前のリラックス</small></div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">15:30 — 16:30</div>
+        <div class="schedule-event"><strong>シャワー → レイトチェックアウト</strong><small>事前依頼必須・18時まで延長可</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">16:30</div>
+        <div class="schedule-event">タナロット寺院へ出発</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">18:00 — 19:00</div>
+        <div class="schedule-event"><strong>タナロット寺院でサンセット鑑賞</strong><small>日没18:15頃</small></div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">19:00 — 19:30</div>
+        <div class="schedule-event">周辺で軽食</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">19:30</div>
+        <div class="schedule-event">空港へ出発</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">21:00</div>
+        <div class="schedule-event">デンパサール空港着</div>
+      </div>
+      <div class="schedule-row">
+        <div class="schedule-time">21:00 — 23:30</div>
+        <div class="schedule-event">チェックイン、出国審査、ラウンジで休憩</div>
+      </div>
+      <div class="schedule-row highlight">
+        <div class="schedule-time">0:20 (7/1)</div>
+        <div class="schedule-event"><strong>日本へ出発 ✈</strong></div>
+      </div>
+    </div>
+
+    <div class="day-side">
+      <div class="map-wrap">
+        <iframe src="https://www.google.com/maps?q=-8.6212,115.0868&z=10&output=embed" loading="lazy"></iframe>
+        <div class="map-label">Sanur → Tanah Lot → Airport</div>
+      </div>
+      <div class="tip-card">
+        <div class="tip-card-title">Smart Routing</div>
+        <div class="tip-card-body">
+          タナロットから空港まで<strong>直行で約1時間</strong>。サヌールに戻らず、タナロット → 空港のルートが効率的。<strong>ホテルへの大きな荷物はチェックアウト後ホテルに預けて、夕方シャワー後にピックアップ</strong>するのが理想。
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== TIPS SECTION ========== -->
+<section class="tips-bg">
+  <div class="section">
+    <div class="section-head">
+      <div>
+        <div class="section-eyebrow">Practical Notes</div>
+        <h2 class="section-title">旅を成功させる<em>10の心得</em></h2>
+      </div>
+    </div>
+
+    <div class="tips-grid">
+      <div class="tip">
+        <div class="tip-num">№ 01</div>
+        <div class="tip-title">専用車＋ドライバーが最優先</div>
+        <div class="tip-body">Day 2-7はほぼ毎日長距離移動。<strong>1週間チャーター</strong>で同じドライバーをつけると、荷物も時間も柔軟に。1日7,000-9,000円目安。</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 02</div>
+        <div class="tip-title">事前予約マスト3点</div>
+        <div class="tip-body"><strong>①Day 6 ジンバランBBQ</strong>（前日まで）<strong>②Day 7 ペニダ島ツアー</strong>（1週間前）<strong>③Day 8 レイトチェックアウト</strong>（メールで事前連絡）</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 03</div>
+        <div class="tip-title">服装と防寒</div>
+        <div class="tip-body">日中は28-31℃で薄着でOK。ただし<strong>キンタマーニ（標高1,500m）と機内</strong>は冷えるので薄手の羽織りが必須。寺院では肩・膝を覆う服または貸出サロン。</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 04</div>
+        <div class="tip-title">現金は多めに</div>
+        <div class="tip-body">寺院入場料、小さな食堂、屋台、チップ — 現金が活躍する場面が多い。ATMよりも<strong>空港やショッピングモールでまとめて両替</strong>するのが安心。</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 05</div>
+        <div class="tip-title">Grab / Goは強い味方</div>
+        <div class="tip-body">配車アプリ「Grab」「Gojek」をインストールしておくと、近距離移動が格安・透明性高く動ける。観光地巡りは専用車の方が楽だが、夜の食事などはこれが便利。</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 06</div>
+        <div class="tip-title">水と日焼け対策</div>
+        <div class="tip-body">水道水は飲めない。<strong>ペットボトル必携</strong>。日差しは年中強烈なので、日焼け止め・帽子・サングラスを忘れずに（ウルワツでは猿対策で外す！）。</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 07</div>
+        <div class="tip-title">猿対策（マジ）</div>
+        <div class="tip-body">ウルワツとモンキーフォレストの猿は<strong>サングラス・帽子・スマホ・食べ物を狙ってきます</strong>。光るもの・揺れるものは身につけない、リュックは前に。</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 08</div>
+        <div class="tip-title">電源プラグはCタイプ</div>
+        <div class="tip-body">日本のAタイプとは違うので、<strong>変換プラグを忘れずに</strong>。電圧は220V（日本は100V）なので、ドライヤー等は対応機器を確認。</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 09</div>
+        <div class="tip-title">SIM / eSIMで通信を確保</div>
+        <div class="tip-body">空港でローカルSIMを買うか、<strong>日本でeSIM（Airaloなど）を事前購入</strong>。Grabや地図アプリを快適に使うため、データ通信は必須。</div>
+      </div>
+
+      <div class="tip">
+        <div class="tip-num">№ 10</div>
+        <div class="tip-title">予備日のゆとりを忘れずに</div>
+        <div class="tip-body">バリは寺院儀式や交通渋滞で予定が狂いやすい。<strong>「ハードな日」と「休養日」を交互に</strong>配置したスケジュールなので、無理せず予定を入れ替える柔軟さを。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-mark">— Selamat jalan —</div>
+  <div class="footer-text">Bali Family Trip · 6.23 — 7.1, 2026</div>
+</footer>
+
+</body>
+</html>
